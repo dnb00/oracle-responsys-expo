@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          package="com.pushio.manager.rn">
+
+    <application>
+        <service android:name="com.pushio.manager.rn.RCTPIOFirebaseMessagingService"
+                android:exported="false"
+                android:priority="999">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+
+        <service
+            android:name="com.pushio.manager.rn.RCTPIONotificationHandlerService"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+    </application>
+
+</manifest>

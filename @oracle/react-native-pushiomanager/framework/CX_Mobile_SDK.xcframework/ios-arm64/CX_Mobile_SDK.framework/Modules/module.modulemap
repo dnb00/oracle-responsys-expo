@@ -1,0 +1,6 @@
+framework module CX_Mobile_SDK {
+  umbrella header "CX_Mobile_SDK.h"
+  export *
+
+  module * { export * }
+}
